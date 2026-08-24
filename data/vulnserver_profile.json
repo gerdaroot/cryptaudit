@@ -1,0 +1,9 @@
+{
+  "base_url": "http://127.0.0.1:5002",
+  "jwt": {
+    "login": {"method": "POST", "path": "/login", "json": {"user": "alice"}, "token_field": "token"},
+    "protected": {"path": "/account", "admin_signal": "flag{"}
+  },
+  "session": {"path": "/session", "token_field": "token", "samples": 6},
+  "ecb": {"path": "/encrypt", "method": "POST", "data_field": "data", "ct_field": "ciphertext"}
+}
